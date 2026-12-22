@@ -29,7 +29,7 @@ Before that: Chief Architect & Development Manager at ACCESS Newswire (led 6 eng
 ### Open source
 
 - **[jeito](https://github.com/LabskAI/jeito)**: design skills for coding agents. Five skills that build fast, animated pages in one HTML file. The name is Portuguese for a knack. Live at [jeito.dev](https://jeito.dev).
-- **[solos](https://github.com/hertonwork/solos)**: a static server for single-page apps in one Node file. No npm dependencies, 100/100 Lighthouse, self-updating PWA, MCP endpoint for coding agents. `npx @labs_kai/solos` · live at [server.herton.work](https://server.herton.work).
+- **[solos](https://github.com/hertonwork/solos)**: a static server for single-page apps in one Node file. No npm dependencies, 100/100 Lighthouse, self-updating PWA, MCP endpoint for coding agents. `npx @labs_kai/solos` · live at [solos.herton.work](https://solos.herton.work).
 - **[minim](https://github.com/hertonwork/minim)**: the smallest HTML-first reactive library (0.5 KB core, 1.2 KB paste-in). Live at [minim.herton.work](https://minim.herton.work).
 - **[sscss](https://github.com/hertonwork/sscss)**: super small CSS. 1–3 letter utilities, and a generator that ships only the rules your page uses. Live at [sscss.herton.work](https://sscss.herton.work).
 - **[rotor](https://github.com/hertonwork/rotor)**: motion for web pages. 21 effects, one class each, and a page carries only the ones it uses. See them all on [jeito.dev](https://jeito.dev).
